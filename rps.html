@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissor Game</title>
+    <link rel="stylesheet" href="rps.css" />
+  </head>
+  <body>
+    <header>
+      <h1 class="titleH1">
+        Rock Paper Scissor <span class="titleSpan"> Game</span>
+      </h1>
+    </header>
+    <div class="toggle-container">
+      <button class="toggleBtn" id="toggleBtnId" onclick="darkmodeToggle();">Darkmode</button>
+    </div>
+    <div class="rl-section">
+      <div class="rl-container">
+        <div class="rl-child">
+          <h3 class="resultP" id="resultId">Result: -- </h3>
+          <h3 class="livesP" id="livesId">Lives: 5</h3>
+        </div>
+      </div>
+    </div>
+    <div class="content-section">
+      <div class="content-container">
+        <div class="mainContent-container">
+          <div class="playerName-container">
+            <input type="text" placeholder="Player name" id="playerInputId"/>
+          </div>
+          <div class="computerName-container">
+            <input class="computerNameInput" type="text" placeholder="Computer" readonly />
+          </div>
+          <div class="playerDisplay-container">
+            <p class="playerDisplayP" id="playerDisplayId">---</p >
+          </div>
+          <div class="vs-container">
+            <p class="vsP">VS.</p>
+          </div>
+          <div class="computerDisplay-container">
+            <p class="computerDisplay" id="computerDisplayId">---</p>
+          </div>
+          <div class="playerScore-container">
+            <p class="playerScoreP" id="playerScoreId">Score:</p>
+          </div>
+          <div class="computerScore-container">
+            <p class="computerScoreP" id="computerScoreId">Score:</p>
+          </div>
+          <div class="playerOption-container">
+            <button id="rockBtnId"><img class="playerRock" src="handSign/rock.jpg" alt="Error image" width="25px" /></button>
+            <button id="paperBtnId"><img class="playerPaper" src="handSign/paper.jpg" alt="Error image" width="25px" /></button>
+            <button id="scissorBtnId"><img class="playerScissor" src="handSign/scissors.jpg" alt="Error image" width="25px" /></button>
+          </div>
+          <div class="computerOption-container">
+            <button><img class="computerRock" src="handSign/rock.jpg" alt="Error image" width="25px" /></button>
+            <button><img class="computerPaper" src="handSign/paper.jpg" alt="Error image" width="25px" /></button>
+            <button><img class="computerScissor" src="handSign/scissors.jpg" alt="Error image" width="25px" /></button>
+          </div>
+          <div class="button-container">
+            <button class="resetBtn" id="resetBtnId">RESET</button>
+            <button class="stopBtn" id="stopBtnId">STOP</button>
+            <button class="startBtn" id="startBtnId">START</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <p class="footerP">Developed by: <span class="footerSpan">Endrian Maglasang</span></p>
+    </footer>
+  </body>
+  <script src="rps.js"></script>
+</html>

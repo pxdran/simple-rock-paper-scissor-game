@@ -1,0 +1,295 @@
+body {
+  margin: 0px;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  border-bottom: 2px solid black;
+}
+
+.titleH1 {
+  font-size: 2em;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+}
+
+.toggle-container{
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+}
+
+.toggleBtn{
+  border: 2px solid black;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 900;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 1px 5px;
+  color: white;
+  background: black;
+  transition: all 0.9s ease;
+}
+
+.toggleBtn:hover{
+  transform: scale(1);
+}
+
+.rl-section{
+  display: flex;
+  justify-content: center;
+}
+
+.rl-container{
+  width: 24em;
+  border: 2px solid black;  
+  border-radius: 10px;
+}
+
+.rl-child{
+  display: flex;
+  justify-content: space-between;
+  font-family: monospace;
+  padding: 0px 20px;
+}
+
+.content-section {
+  display: flex;
+  justify-content: center;
+}
+
+.content-container {
+  /*   width: 50%;
+  height: 70%; */
+  /*   border: 2px solid red; */
+}
+
+.mainContent-container {
+  display: grid;
+  grid-template-columns: 1fr 30px 1fr;
+  grid-template-rows: repeat(6, 1fr);
+  border: 2px solid black;
+  border-radius: 10px;
+  place-content: center;
+  margin: 10px 20px 50px 20px;
+}
+
+.playerName-container {
+  grid-column: 1/2;
+  grid-row: 1/2;
+  text-align: center;
+  place-content: center;
+}
+
+.playerName-container input {
+  width: 60%;
+  font-size: 15px;
+  border: 2px solid black;
+  border-radius: 5px;
+  text-align: center;
+  outline: none;
+  font-weight: 600;
+}
+
+.computerName-container {
+  grid-column: 3/4;
+  grid-row: 1/2;
+  text-align: center;
+  place-content: center;
+}
+
+.computerName-container input {
+  width: 60%;
+  font-size: 15px;
+  border: 2px solid black;
+  border-radius: 5px;
+  text-align: center;
+  outline: none;
+}
+
+.computerNameInput::placeholder {
+  color: black;
+  font-weight: 600;
+}
+
+.playerDisplay-container {
+  grid-column: 1/2;
+  grid-row: 2/4;
+  text-align: center;
+  place-content: center;
+  border: 2px solid black;
+  border-radius: 5px;
+  margin: 5px 10px;
+  padding: 15px 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+}
+
+.vs-container {
+  grid-column: 2/3;
+  grid-row: 2/4;
+  place-content: center;
+  text-align: center;
+  font-weight: 900;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.computerDisplay-container {
+  grid-column: 3/4;
+  grid-row: 2/4;
+  text-align: center;
+  place-content: center;
+  border: 2px solid black;
+  border-radius: 5px;
+  margin: 5px 10px;
+  padding: 15px 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+}
+
+.playerScore-container {
+  grid-column: 1/2;
+  grid-row: 4/5;
+  place-content: center;
+}
+
+.playerScoreP {
+  font-family: monospace;
+  border: 2px solid black;
+  border-radius: 5px;
+  margin: 0px 40px;
+  padding-left: 5px;
+}
+
+.computerScore-container {
+  grid-column: 3/4;
+  grid-row: 4/5;
+  place-content: center;
+}
+
+.computerScoreP {
+  font-family: monospace;
+  border: 2px solid black;
+  border-radius: 5px;
+  margin: 0px 40px;
+  padding-left: 5px;
+}
+
+.playerOption-container {
+  grid-column: 1/2;
+  grid-row: 5/6;
+  text-align: center;
+  place-content: center;
+}
+
+.playerOption-container button{
+  border: none;
+  background: none;
+}
+
+.playerOption-container img {
+  border-radius: 5px;
+}
+
+.playerRock {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.playerRock:hover {
+  transform: scale(1.1);
+}
+
+.playerPaper {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.playerPaper:hover {
+  transform: scale(1.1);
+}
+
+.playerScissor {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.playerScissor:hover {
+  transform: scale(1.1);
+}
+
+.computerOption-container {
+  grid-column: 3/4;
+  grid-row: 5/6;
+  text-align: center;
+  place-content: center;
+}
+
+.computerOption-container button{
+  border: none;
+  background: none;
+}
+
+.computerOption-container img {
+  border-radius: 5px;
+}
+
+.computerRock {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.computerRock:hover {
+  transform: scale(1.1);
+}
+
+.computerPaper {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.computerPaper:hover {
+  transform: scale(1.1);
+}
+
+.computerScissor {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.computerScissor:hover {
+  transform: scale(1.1);
+}
+
+.button-container {
+  grid-column: 1/4;
+  grid-row: 6/7;
+  text-align: center;
+  place-content: center;
+}
+
+.button-container button {
+  border: 2px solid black;
+  border-radius: 5px;
+  font-weight: 700;
+  padding: 5px;
+  margin: 0px 5px;
+}
+
+footer {
+  border-top: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.footerP {
+  font-size: 17px;
+  font-weight: 700;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.footerSpan {
+}
+
